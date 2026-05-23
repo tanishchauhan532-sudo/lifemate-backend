@@ -1,7 +1,7 @@
 # Stage 1: Build the engine
 FROM eclipse-temurin:24-jdk AS build
 WORKDIR /app
-COPY src/main/java/com/lifemate/backend .
+COPY . .
 RUN chmod +x mvnw
 RUN ./mvnw clean package -DskipTests
 
